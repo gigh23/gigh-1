@@ -50,3 +50,43 @@ document.getElementById(
         ).innerHTML = l_c
     }
 )
+document.getElementById(
+    "i"
+).addEventListener(
+    "click",
+    () => {
+        let l_d = Number(
+            document.getElementById(
+                "f"
+            ).value
+        )
+        let l_e = Number(
+            document.getElementById(
+                "h"
+            ).value
+        )
+        document.getElementById(
+            "j"
+        ).innerText = l_d + l_e
+    }
+)
+document.getElementById(
+    "n"
+).addEventListener(
+    "click",
+    () => {
+        let l_f = Number(
+            document.getElementById(
+                "k"
+            ).value
+        )
+        let l_g = Number(
+            document.getElementById(
+                "m"
+            ).value
+        )
+        document.getElementById(
+            "o"
+        ).innerText = l_f - l_g
+    }
+)
