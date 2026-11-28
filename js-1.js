@@ -1,9 +1,9 @@
-let l_c = ""
 document.getElementById(
     "d"
 ).addEventListener(
     "click",
     () => {
+        let l_c = ""
         let l_a = [
             "green", "yellow", "red"
         ]
@@ -48,5 +48,32 @@ document.getElementById(
         document.getElementById(
             "e"
         ).innerHTML = l_c
+    }
+)
+document.getElementById(
+    "q"
+).addEventListener(
+    "click",
+    () => {
+        let l_f = Number(
+            document.getElementById(
+                "p"
+            ).value
+        ) % 2
+        if (l_f == 1) {
+            document.getElementById(
+                "r"
+            ).innerText = "홀수입니다."
+            document.getElementById(
+                "p"
+            ).style.backgroundColor = "blue"
+        } else {
+            document.getElementById(
+                "r"
+            ).innerText = "짝수입니다."
+            document.getElementById(
+                "p"
+            ).style.backgroundColor = "red"
+        }
     }
 )
